@@ -143,7 +143,7 @@ Este proyecto se plantea como un **encargo simulado**, no parte de una empresa r
 | RNF-04 | Las contraseñas de los empresarios deben almacenarse con hash y sal, nunca en texto plano ni cifradas de forma reversible. | no funcional | Se inspecciona la base de datos y se verifica que la columna de contraseña contiene un hash con sal (BCrypt) y no la contraseña original. |
 | REST-01 | La primera versión mínima debe estar funcionando antes del 31-mar-2027. | restricción | Se comprueba la fecha de entrega del despliegue en el servidor y la funcionalidad de las 4 funcionalidades imprescindibles. |
 | REST-02 | No se usarán datos personales reales; solo datos de ejemplo. | restricción | Se revisa que la base de datos de pruebas contenga únicamente nombres, teléfonos y emails ficticios. |
-| REST-03 | El backend debe desarrollarse con Java 21 y Spring Boot, y la base de datos debe ser SQL (MySQL o PostgreSQL). | restricción | Se verifica en el repositorio (pom.xml/build.gradle y configuración de conexión a BD) que se usan las tecnologías indicadas. |
+| REST-03 | El backend debe desarrollarse con Java 21 y Spring Boot, y la base de datos debe ser PostgreSQL. | restricción | Se verifica en el repositorio (pom.xml/build.gradle y configuración de conexión a BD) que se usan las tecnologías indicadas. |
 
 ### Matriz de trazabilidad
 
@@ -264,7 +264,7 @@ El proyecto lo desarrolla **una sola persona**, con el **tutor** como revisor y 
 | **F0. Arranque y documentación inicial** | 6 → 26 nov 2026 | Definir el proyecto, el problema, el alcance y el estado del arte | `00-documentoInicio.md` aprobado y `01-analisis.md` completo (**H1**) | — |
 | **F1. Análisis del estado del arte** | 26 nov → 15 dic 2026 | Comparar soluciones existentes y justificar las decisiones técnicas | `01b-sota.md` con fuentes y fecha de acceso | F0 (alcance definido) |
 | **F2. Diseño y planificación** | 16 dic 2026 → 21 ene 2027 | Modelo de datos, arquitectura, prototipos de interfaz y planificación | `02-diseno.md`, `03-planificacion.md` (pendiente, se crea en H2) y tablero de tareas (**H2**) | F1 (decisiones técnicas) |
-| **F3. Preparación del entorno** | en paralelo a F1–F2 (nov 2026 → ene 2027) | Instalar y probar el entorno: JDK, Spring Boot, MySQL/PostgreSQL, Git y un despliegue de prueba | Repositorio con proyecto base que arranca, conecta a la base de datos y se despliega | F0 |
+| **F3. Preparación del entorno** | en paralelo a F1–F2 (nov 2026 → ene 2027) | Instalar y probar el entorno: JDK, Spring Boot, PostgreSQL, Git y un despliegue de prueba | Repositorio con proyecto base que arranca, conecta a la base de datos y se despliega | F0 |
 | **F4. Desarrollo de la versión mínima** | 22 ene → 31 mar 2027 | Implementar las 4 funcionalidades imprescindibles (RF-01 a RF-05): calendario configurable, gestión de citas, página pública de reserva y asignación automática entre trabajadores | Versión desplegada y usable con datos de ejemplo | F2 (diseño y modelo de datos) y F3 (entorno) |
 | **F5. Funcionalidades opcionales y pruebas** | 1 abr → 30 abr 2027 | Añadir historial de clientes (RF-06) y recordatorios (RF-07); ejecutar las pruebas P-01 a P-13 y la auditoría de accesibilidad (RNF-03) | Registro de pruebas y correcciones aplicadas | F4 (versión mínima estable) |
 | **F6. Cierre, memoria y defensa** | 1 may → 7 may 2027 | Documentación final, manual de despliegue, memoria y presentación | Documentación definitiva y defensa (**H3**) | F5 |

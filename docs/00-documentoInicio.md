@@ -85,7 +85,7 @@ Más adelante se podría expandir a otros tipos de usuarios, como redes de profe
 | JavaScript | Interactividad en el cliente (calendario, formularios, reserva) | algo |
 | Java 21 | Lógica del servidor y backend de la aplicación | algo |
 | Spring Boot | Framework Java para crear la API y servicios del backend | nada |
-| SQL (MySQL / PostgreSQL) | Base de datos para usuarios, citas, trabajadores y disponibilidad | algo |
+| SQL (PostgreSQL) | Base de datos para usuarios, citas, trabajadores y disponibilidad | algo |
 | Git y GitHub | Control de versiones y repositorio del proyecto | algo |
 | Despliegue (servidor en la nube o similar) | Publicar la aplicación para que esté accesible por internet | nada |
 

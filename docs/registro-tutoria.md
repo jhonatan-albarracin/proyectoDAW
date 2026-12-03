@@ -8,4 +8,5 @@ Una entrada **cada semana**. El tutor puede comentar aspectos técnicos en el Pu
 
 | Fecha | Horas gestión/doc. | Horas producto | Decisiones técnicas | Avances | Bloqueos | Siguiente paso |
 |---|---|---|---|---|---|---|
-| 2026-11-06 | | | | | | |
+| 2026-11-14 | 3 | 0 | Definir el alcance de miCita, el colectivo objetivo y las fuentes base del análisis (MITES, UPTA, Fortune Business Insights). | Completado `docs/00-documentoInicio.md`; redactados apartados 1-3 de `docs/01-analisis.md`; elaboradas preguntas y tabla de soluciones en `docs/01b-sota.md` (apartados 1 y 2). | Ninguno | Completar requisitos, obligaciones, ayudas, guion y glosario en `docs/01-analisis.md`, y cerrar el hueco en `docs/01b-sota.md`. |
+| 2026-11-21 | 4 | 0 | Fijar nomenclatura funcional (RF/RNF/REST, OBJ, CU, pruebas), usar Mermaid para diagramas y mantener el proyecto como encargo simulado sin datos personales reales. | Completados apartados 4-8 de `docs/01-analisis.md` (requisitos, trazabilidad, obligaciones, ayudas, guion y glosario); redactado el apartado 5 de `docs/01b-sota.md`; actualizados `docs/registro-tutoria.md` y `docs/publicacion-y-privacidad.md`. | Ninguno | Atender feedback del tutor, preparar las correcciones de H1 y planificar el trabajo de H2 (`01b-sota.md` apartados 3, 4, 6-8). |
