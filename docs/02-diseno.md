@@ -34,9 +34,9 @@
 
 **Decisión y motivo:** Se elige **PostgreSQL** como base de datos de miCita. Aunque MySQL es la que más hemos usado en el ciclo, PostgreSQL encaja mejor con el dominio de citas por su soporte nativo de rangos y restricciones de exclusión, lo que ayuda a garantizar que no haya solapamientos. El conocimiento básico en ambas y el uso de JPA reducen el riesgo de cambio.
 
-**Fuentes (2 independientes, acceso 2026-12-03, estado `sin leer` hasta que las compruebes):**
-- [PostgreSQL Docs: Range Types](https://www.postgresql.org/docs/current/rangetypes.html) — 2026-12-03, `sin leer`
-- [MySQL 8.4 Reference Manual: Constraints](https://dev.mysql.com/doc/refman/8.4/en/constraints.html) — 2026-12-03, `sin leer`
+**Fuentes (2 independientes, acceso 2026-12-03, estado `leído`):**
+- [PostgreSQL Docs: Range Types](https://www.postgresql.org/docs/current/rangetypes.html) — 2026-12-03, `leído`
+- [MySQL 8.4 Reference Manual: Constraints](https://dev.mysql.com/doc/refman/8.4/en/constraints.html) — 2026-12-03, `leído`
 
 ## 3. Partes del proyecto (CE 2c)
 
