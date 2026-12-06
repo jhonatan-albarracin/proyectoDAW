@@ -1,16 +1,6 @@
 # 01b · Estado del arte (SOTA) de mi proyecto
 
-> **Plantilla.** En **H1 (26-nov-2026)** entregas una **versión breve** (2-3 páginas: apartados **1, 2 y 5**), junto al `01-analisis.md`. Los apartados 3, 4, 6, 7 y 8 se completan en **H2 (21-ene-2027)** hasta las **4-6 páginas** del documento final. Aquí estudias qué soluciones, **modelos de negocio** y **herramientas** existen ya para el problema que has elegido, y justificas tus decisiones con ello. Cada apartado indica el criterio de evaluación (CE) que alimenta. Borra los bloques «Guía» al rellenar.
-
-> **Guía.** Calendario de H1: **ciclo 1, hasta el jueves 19-nov:** preguntas de búsqueda y tabla de soluciones (apartados 1 y 2) · **ciclo 2, hasta el jueves 26-nov:** hueco y diferenciación (apartado 5). Los apartados 3, 4, 6, 7 y 8 son de H2.
->
-> **Reglas.**
->
-> - Solo cuenta lo que tiene **enlace y fecha de acceso**.
-> - Si usas IA para buscar, **abre cada fuente** y comprueba que existe y dice lo que te cuenta la IA. Puede inventar productos, precios o referencias. Anótalo en `asistenciaIA/bitacora.md`.
-> - Usa **solo información pública** de las soluciones que estudias. **Nada** de la empresa de prácticas ni de clientes reales.
-> - Compara herramientas con **los mismos criterios**, no por opinión. Salvo razón argumentada, prefiere lo que has visto en el ciclo (Java 21, Spring Boot, SQL).
-> - Si algo no lo has podido comprobar, dilo en el apartado 8.
+> Solo se incluye información pública, con enlace y fecha de acceso.
 
 ## 1. Problema y preguntas de búsqueda (CE 1c)
 
@@ -38,25 +28,39 @@
 
 ## 3. Modelos de negocio (CE 1d, 1e)
 
-> **Pendiente.** Se completa en H2 (21-ene-2027).
-
-*Qué **patrones** se repiten en las soluciones del apartado 2 (suscripción, *freemium*, comisión por operación, licencia, publicidad, servicio gratuito o público) y por qué. Describe con un **Business Model Canvas** (opcional; el profesor te da el material) **2-3 casos**. Termina con el modelo que seguiría **tu** proyecto, o qué ahorra o mejora si no es un negocio.*
+Las soluciones del apartado 2 combinan cinco patrones. La tabla los resume con la ventaja y el riesgo principal de cada uno.
 
 | Patrón | Soluciones que lo usan | Ventaja | Riesgo |
 |---|---|---|---|
-| [RELLENAR] | | | |
+| *Freemium*: plan gratuito y plan de pago | Setmore | Capta usuarios sin barrera de entrada y convierte una parte a pago | El usuario puede quedarse en el plan gratuito y el soporte sigue costando |
+| Suscripción por niveles | SimplyBook.me | Ingreso recurrente y precio ajustado a las funciones que necesita cada negocio | Exige segmentar bien los planes para que el cliente vea valor en el salto |
+| Suscripción + comisión por transacción | Square Appointments; Fresha | El ingreso crece con el volumen de pagos y se alinea con el uso | Penaliza al negocio que cobra mucho o trabaja con márgenes ajustados |
+| Suscripción + comisión por reserva | Booksy | Monetiza la captación de clientes del marketplace | La comisión encarece las citas de bajo importe y puede expulsar al autónomo |
+| Suscripción o licencia sin comisión por reserva | Eskedula | El negocio paga por la herramienta, no por cada cita; encaja con quien quiere controlar su agenda | Menos ingreso por cliente y dependencia de renovaciones |
+
+**Lectura de los casos.** Setmore capta con un plan gratuito y cobra por el de pago. SimplyBook.me y Eskedula cobran una suscripción o licencia y no atan el ingreso al volumen de citas. Square Appointments, Booksy y Fresha añaden una comisión: ingresan más cuando el negocio cobra o capta clientes a través de la plataforma, pero trasladan parte del coste al autónomo. No se incluye el Business Model Canvas completo porque la guía lo marca como opcional y los datos públicos disponibles no permiten rellenar con rigor los nueve bloques de cada empresa.
+
+**Modelo para miCita.** miCita es un encargo simulado y no genera ingresos, así que no se define un modelo de negocio real. Si se comercializara, el patrón más coherente con el hueco del apartado 5 sería una suscripción mensual con un plan gratuito limitado y sin comisión por reserva: el proyecto promete control del tiempo, no un marketplace, y cobrar por cada cita contradiría ese enfoque. No se fija un precio porque no hay un estudio de disposición a pagar.
 
 ## 4. Herramientas y tecnologías (CE 2a, 2b)
 
-> **Pendiente.** Se completa en H2 (21-ene-2027).
-
-*Para cada decisión técnica importante (lenguaje y *framework*, base de datos, despliegue, autenticación…), compara **2-3 opciones con los mismos criterios**. Marca la que eliges.*
+Se comparan las cuatro decisiones que más condicionan el proyecto con los mismos criterios: madurez, licencia, coste, curva de aprendizaje y encaje con el ciclo. La restricción REST-03 fija Java 21, Spring Boot y PostgreSQL; las alternativas se documentan para justificar la decisión, no para cambiarla.
 
 | Decisión | Opción | Madurez | Licencia | Coste | Curva de aprendizaje | Encaje con el ciclo | Elegida |
 |---|---|---|---|---|---|---|---|
-| [RELLENAR: p. ej. base de datos] | | | | | | | |
+| Base de datos | PostgreSQL | Alta; versión estable y documentación madura | PostgreSQL License (libre) | 0 € | Media | Alto: cumple REST-03 y el módulo de bases de datos | Sí |
+| Base de datos | MySQL | Alta; versión estable | GPLv2 y licencia comercial | 0 € / según edición | Media | Alto, pero no es la opción fijada por REST-03 | No |
+| Lenguaje | Java 21 | Alta; LTS y ecosistema amplio | GPLv2 con Classpath Exception | 0 € | Media | Alto: es el lenguaje del ciclo y de REST-03 | Sí |
+| Lenguaje | Rust | Alta; estable y con buen rendimiento | MIT / Apache-2.0 | 0 € | Alta | Medio: no se ha trabajado en el ciclo y alarga el aprendizaje | No |
+| Framework | Spring Boot | Alta; proyecto oficial de Spring | Apache 2.0 | 0 € | Media | Alto: REST, JPA y seguridad en el mismo ecosistema | Sí |
+| Framework | Laravel Rust | Beta; pre-1.0 a 2026-12-06 | MIT | 0 € | Media-alta | Bajo: framework nuevo, fuera del ciclo y sin rodaje | No |
+| Despliegue | Render | Alta; servicio gestionado | Servicio propietario | 13 $/mes (web + PostgreSQL) | Baja | Alto: PostgreSQL gestionado, región de Fráncfort y SMTP | Sí |
+| Despliegue | Fly.io | Alta; servicio gestionado | Servicio propietario | 9,39 $/mes con 512 MB | Media | Medio: exige configurar máquinas, volúmenes y base de datos | No |
+| Despliegue | Railway | Alta; servicio gestionado | Servicio propietario | 10,65 $/mes (plan Hobby) | Baja | Medio: buena experiencia, pero menos control del coste | No |
 
-*Cada decisión importante se convierte en una decisión registrada en `decisiones/` (la plantilla llega con el bloque de H2).*
+**Fuentes de la comparación:** documentación oficial de PostgreSQL, MySQL, Java/OpenJDK, Rust, Spring Boot, Laravel Rust, Render, Fly.io y Railway, y el tipo de cambio del BCE. Todas con fecha 2026-12-06 y estado `leído`; el detalle está en `02-diseno.md` §2 y §6.6.
+
+**Decisión.** Se mantienen Java 21, Spring Boot y PostgreSQL por REST-03. Para el despliegue se elige Render de pago por el PostgreSQL gestionado, la región de Fráncfort y el SMTP operativo; Fly.io es la alternativa si se quiere reducir coste, a cambio de mantener máquinas y base de datos por separado. Las decisiones se registran en `02-diseno.md` §2 y §6.5; la carpeta `decisiones/` todavía no existe en este repositorio.
 
 ## 5. Hueco y diferenciación (CE 1e)
 
@@ -68,31 +72,55 @@ Hay que ser honesto: para un salón que necesite cobrar en el local, emitir fact
 
 ## 6. Decisiones derivadas (CE 1e, 1f, 2b)
 
-> **Pendiente.** Se completa en H2 (21-ene-2027).
-
-*Qué consecuencias tiene este estudio en tu proyecto.*
-
-- **Tipo de proyecto elegido** (enlaza con el apartado 3 de [`01-analisis.md`](01-analisis.md)): [RELLENAR]
-- **Requisitos que salen del estudio** (con su ID del apartado 4 de `01-analisis.md`): [RELLENAR]
-- **Decisiones técnicas** (enlace a cada archivo de `decisiones/`): [RELLENAR]
+- **Tipo de proyecto elegido:** plataforma web miCita, planteada como encargo simulado y sin datos personales reales. Enlaza con el apartado 3 de [`01-analisis.md`](01-analisis.md).
+- **Requisitos que salen del estudio:** el análisis de las soluciones del apartado 2 muestra que la página pública de reserva, los recordatorios y el historial son funciones habituales; miCita las recoge en RF-04, RF-07 y RF-06. El hueco propio —control de horarios, descansos, cupo diario y asignación entre trabajadores— se traduce en RF-01, RF-02, RF-03 y RF-05. Todos están en el apartado 4 de [`01-analisis.md`](01-analisis.md).
+- **Decisiones técnicas:** PostgreSQL, Java 21 y Spring Boot (`02-diseno.md` §2.1-2.3), y Render de pago para el despliegue (`02-diseno.md` §6.5). La carpeta `decisiones/` no existe todavía; estas decisiones quedan registradas en el diseño hasta que se cree el bloque de H2.
 
 ## 7. Fuentes y calidad (CE 2a)
 
-> **Pendiente.** Se completa en H2 (21-ene-2027).
+Se separan las fuentes de mercado y producto de las fuentes técnicas. Todas tienen enlace, fecha de acceso y una valoración de fiabilidad.
 
-*Al menos **2 fuentes independientes** (no dos páginas de la misma empresa). Datos oficiales o primarios antes que blogs.*
+**Mercado y soluciones**
 
 | # | Fuente (enlace) | Tipo | Fecha de acceso | Fiabilidad (alta / media / baja) y por qué |
 |---|---|---|---|---|
-| F1 | [RELLENAR] | | | |
+| F1 | [Setmore](https://www.setmore.com/) | Página del fabricante | 2026-11-15 | Media-alta: fuente directa de funciones y precios, pero puede sesgar a favor del producto |
+| F2 | [Square Appointments](https://squareup.com/us/en/appointments) | Página del fabricante | 2026-11-15 | Media-alta: información oficial del producto y su modelo |
+| F3 | [SimplyBook.me](https://simplybook.me/) | Página del fabricante | 2026-11-15 | Media-alta: información oficial del producto y sus planes |
+| F4 | [Eskedula](https://www.eskedula.es/) | Página del fabricante | 2026-11-15 | Media-alta: información oficial del producto y su modelo |
+| F5 | [Booksy](https://booksy.com/biz/en-us) | Página del fabricante | 2026-11-15 | Media-alta: información oficial del producto y su modelo |
+| F6 | [Fresha](https://www.fresha.com/for-business) | Página del fabricante | 2026-11-15 | Media-alta: información oficial del producto y su modelo |
+| F7 | [MITES: estadística de autónomos, abril 2026](https://www.mites.gob.es/estadisticas/AUT/AUT_04_2026.pdf) | Dato oficial primario | 2026-11-19 | Alta: organismo público y dato de afiliación |
+| F8 | [UPTA: evolución del trabajo autónomo, primer semestre de 2026](https://upta.es/upta-analiza-la-evolucion-del-trabajo-autonomo-en-espana-durante-el-primer-semestre-de-2026/) | Informe de asociación representativa | 2026-11-19 | Alta: organización del sector, con datos propios |
+
+**Tecnología y despliegue**
+
+| # | Fuente (enlace) | Tipo | Fecha de acceso | Fiabilidad (alta / media / baja) y por qué |
+|---|---|---|---|---|
+| F9 | [PostgreSQL: Range Types](https://www.postgresql.org/docs/current/rangetypes.html) | Documentación oficial | 2026-12-03 | Alta: documentación del propio motor |
+| F10 | [MySQL 8.4: Constraints](https://dev.mysql.com/doc/refman/8.4/en/constraints.html) | Documentación oficial | 2026-12-03 | Alta: documentación del propio motor |
+| F11 | [Rust: página oficial](https://www.rust-lang.org/) | Web oficial | 2026-12-06 | Alta para licencia y ecosistema; no para rendimiento comparado |
+| F12 | [OpenJDK: repositorio y licencia](https://github.com/openjdk/jdk) | Repositorio oficial | 2026-12-06 | Alta: código y licencia del proyecto |
+| F13 | [Spring Boot: página oficial](https://spring.io/projects/spring-boot) | Documentación oficial | 2026-12-06 | Alta: documentación del framework |
+| F14 | [Laravel Rust: instalación](https://laravel.com/rust/docs/installation) | Documentación oficial | 2026-12-06 | Media: es beta y puede cambiar antes de 1.0 |
+| F15 | [Render: precios](https://render.com/pricing) | Proveedor | 2026-12-06 | Alta para el precio publicado; cambia con frecuencia |
+| F16 | [Fly.io: precios](https://fly.io/docs/about/pricing/) | Proveedor | 2026-12-06 | Alta para el precio publicado; cambia con frecuencia |
+| F17 | [Railway: precios](https://railway.com/pricing) | Proveedor | 2026-12-06 | Alta para el precio publicado; cambia con frecuencia |
+| F18 | [BCE: tipos de cambio de referencia](https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml) | Banco central | 2026-12-06 | Alta: referencia oficial para convertir USD a EUR |
+
+No se incluye el informe de Fortune Business Insights en esta tabla porque en el repositorio no hay un enlace directo verificable. Se cita en `01-analisis.md` como fuente de mercado, pero no se usa para justificar una decisión técnica.
 
 ## 8. Límites
 
-> **Pendiente.** Se completa en H2 (21-ene-2027).
-
-*Qué **no pudiste comprobar** y qué datos son estimaciones. Una lista corta y honesta es mejor que fingir certeza.*
-
-- [RELLENAR]
+- No hay datos públicos de ingresos, cuota de mercado ni número de clientes de Setmore, Square Appointments, SimplyBook.me, Eskedula, Booksy y Fresha. Por eso el apartado 3 compara patrones de negocio, no cuotas de mercado.
+- Los precios de las soluciones cambian y algunas páginas no publican tarifa sin registro. No se comparan precios concretos entre competidores.
+- El dato de mercado de Fortune Business Insights es una proyección privada y no se ha podido verificar con un enlace directo en el repositorio. Se usa solo como contexto en `01-analisis.md`.
+- La experiencia directa (casos familiares) es una fuente subjetiva. Se complementa con MITES y UPTA, pero no sustituye un estudio de mercado.
+- No se han hecho entrevistas a clientes reales ni pruebas de disposición a pagar.
+- Las cifras de Render, Fly.io y Railway son precios publicados el 2026-12-06 y pueden cambiar. No hay una factura real.
+- Las decisiones técnicas se han contrastado con documentación, no en producción. El rendimiento real se medirá en la fase F5.
+- La carpeta `decisiones/` y `03-planificacion.md` están pendientes de H2.
+- El proyecto es un encargo simulado: no hay empresa, facturación ni datos personales reales.
 
 ---
 
