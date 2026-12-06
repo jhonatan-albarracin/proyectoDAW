@@ -135,25 +135,25 @@ Los objetivos de calidad se miden aparte: RNF-01 con P-11, RNF-02 con P-12, RNF-
 
 ## 5. Recursos (CE 2e)
 
-El proyecto lo desarrolla **una sola persona**. Los recursos se agrupan en personales, materiales y servicios externos. Las cantidades son las mínimas para cubrir el alcance del apartado 4. El coste de cada recurso se detalla en el apartado 6.
+El proyecto lo desarrolla **una sola persona**. Los recursos se agrupan en personales, materiales, software y servicios externos. Las cantidades son las mínimas para cubrir el alcance del apartado 4. El coste de cada recurso se detalla en el apartado 6.
 
 ### 5.1 Recursos personales
 
-| Recurso | Cantidad | Para qué |
-|---|---:|---|
-| Desarrollador (yo) | 1 | Análisis, diseño, desarrollo, pruebas y despliegue. La dedicación es la del guion de trabajo (`01-analisis.md`, apartado 7). |
-| Tutor del módulo | 1 | Revisión y aprobación de las entregas. No es un recurso contratado. |
+| Recurso | Tipo | Cantidad | Para qué parte |
+|---|---|---:|---|
+| Desarrollador (yo) | personal | 1 | Análisis, diseño, desarrollo, pruebas y despliegue. La dedicación es la del guion de trabajo (`01-analisis.md`, apartado 7). |
+| Tutor del módulo | personal | 1 | Revisión y aprobación de las entregas. No es un recurso contratado. |
 
 ### 5.2 Recursos materiales
 
-| Recurso | Cantidad | Para qué |
-|---|---:|---|
-| Ordenador portátil | 1 | Desarrollo, compilación y pruebas locales del backend y de la base de datos. |
-| Monitor externo | 1 | Trabajar con el IDE, el navegador y la base de datos a la vez. |
-| Teléfono móvil | 1 | Comprobar la página pública de reserva en una pantalla pequeña. |
-| Conexión a internet | 1 | Descargar dependencias, usar GitHub, desplegar y enviar correos. |
-| Almacenamiento para copias | 1 | Guardar copias de la base de datos y de los documentos. |
-| Espacio de trabajo (mesa y silla) | 1 | Uso continuado durante el desarrollo. |
+| Recurso | Tipo | Cantidad | Para qué parte |
+|---|---|---:|---|
+| Ordenador portátil | material | 1 | Desarrollo, compilación y pruebas locales del backend y de la base de datos. |
+| Monitor externo | material | 1 | Trabajar con el IDE, el navegador y la base de datos a la vez. |
+| Teléfono móvil | material | 1 | Comprobar la página pública de reserva en una pantalla pequeña. |
+| Conexión a internet | material | 1 | Descargar dependencias, usar GitHub, desplegar y enviar correos. |
+| Almacenamiento para copias | material | 1 | Guardar copias de la base de datos y de los documentos. |
+| Espacio de trabajo (mesa y silla) | material | 1 | Uso continuado durante el desarrollo. |
 
 El ordenador portátil, el monitor y el teléfono móvil ya son de mi propiedad: no suponen una compra nueva. Solo se valoran en el presupuesto si hay que reponerlos.
 
@@ -161,25 +161,25 @@ El ordenador portátil, el monitor y el teléfono móvil ya son de mi propiedad:
 
 Todo el software de desarrollo es libre o tiene versión gratuita; no se compra ninguna licencia.
 
-| Recurso | Cantidad | Para qué |
-|---|---:|---|
-| JDK 21 (OpenJDK) | 1 | Compilar y ejecutar el backend (REST-03). |
-| Spring Boot | 1 | Framework del backend (REST-03). |
-| PostgreSQL | 1 | Base de datos (REST-03). |
-| Docker Desktop | 1 | Levantar PostgreSQL y reproducir el entorno. |
-| Git y GitHub | 1 | Control de versiones y repositorio público. |
-| IDE (IntelliJ IDEA Community o VS Code) | 1 | Edición y depuración del código. |
-| Navegador web (Firefox o Chrome) | 1 | Probar la web y usar las herramientas de desarrollo. |
-| axe DevTools | 1 | Auditoría de accesibilidad WCAG 2.1 AA (RNF-03). |
+| Recurso | Tipo | Cantidad | Para qué parte |
+|---|---|---:|---|
+| JDK 21 (OpenJDK) | software | 1 | Compilar y ejecutar el backend (REST-03). |
+| Spring Boot | software | 1 | Framework del backend (REST-03). |
+| PostgreSQL | software | 1 | Base de datos (REST-03). |
+| Docker Desktop | software | 1 | Levantar PostgreSQL y reproducir el entorno. |
+| Git y GitHub | software | 1 | Control de versiones y repositorio público. |
+| IDE (IntelliJ IDEA Community o VS Code) | software | 1 | Edición y depuración del código. |
+| Navegador web (Firefox o Chrome) | software | 1 | Probar la web y usar las herramientas de desarrollo. |
+| axe DevTools | software | 1 | Auditoría de accesibilidad WCAG 2.1 AA (RNF-03). |
 
 ### 5.4 Servicios externos
 
-| Recurso | Cantidad | Para qué |
-|---|---:|---|
-| Hosting de la aplicación | 1 | Publicar el backend y la base de datos para que la web sea accesible (REST-01). |
-| Dominio | 1 | Dirección pública de miCita. |
-| Certificado TLS | 1 | Servir la web por HTTPS. Puede venir incluido en el hosting. |
-| Servicio de correo (SMTP de Gmail) | 1 | Enviar los recordatorios de cita (RF-07). |
+| Recurso | Tipo | Cantidad | Para qué parte |
+|---|---|---:|---|
+| Hosting de la aplicación | servicio | 1 | Publicar el backend y la base de datos para que la web sea accesible (REST-01). |
+| Dominio | servicio | 1 | Dirección pública de miCita. |
+| Certificado TLS | servicio | 1 | Servir la web por HTTPS. Puede venir incluido en el hosting. |
+| Servicio de correo (SMTP de Gmail) | servicio | 1 | Enviar los recordatorios de cita (RF-07). |
 
 Se priorizan las capas gratuitas o de bajo coste. El hosting se decide en el presupuesto (apartado 6): **Render en plan de pago**, porque el plan gratuito no mantiene la base de datos ni permite enviar correo. Si un servicio deja de ser gratuito, se sustituye por otro equivalente antes de asumir el gasto.
 
@@ -198,23 +198,23 @@ Presupuesto para los **6 meses** que van de diciembre de 2026 a mayo de 2027 (ha
 
 ### 6.2 Costes únicos
 
-| Concepto | Proveedor | Coste | Nota |
-|---|---|---:|---|
-| Dominio `.com` (1 año) | Cloudflare Registrar | $11,17 | Renovación al mismo precio |
-| Certificado TLS | Render | $0,00 | Incluido |
-| Equipo | — | $0,00 | Ya disponible |
-| Licencias de software | — | $0,00 | Software libre o gratuito |
-| **Total único** | | **$11,17** | ≈ 10,34 € |
+| Concepto | Cantidad | Precio por unidad | Total | Enlace del precio, fecha y estado |
+|---|---|---:|---:|---|
+| Dominio `.com` (1 año) | 1 año | $11,17 | $11,17 | [Cloudflare Registrar](https://pricing.registrar.cloudflare.com/) — 2026-12-06, `leído` (renovación al mismo precio) |
+| Certificado TLS | 1 | $0,00 | $0,00 | [Render](https://render.com/pricing) — 2026-12-06, `leído` (incluido) |
+| Equipo | 1 | $0,00 | $0,00 | no aplica (ya disponible) |
+| Licencias de software | 1 | $0,00 | $0,00 | no aplica (software libre o gratuito) |
+| **Total único** | | | **$11,17** | no aplica (≈ 10,34 €) |
 
 ### 6.3 Costes recurrentes
 
-| Concepto | Proveedor | Precio/mes | 6 meses |
-|---|---|---:|---:|
-| Servicio web (512 MB RAM) | Render | $7,00 | $42,00 |
-| PostgreSQL (256 MB RAM) | Render | $6,00 | $36,00 |
-| Correo (SMTP de Gmail) | Google | $0,00 | $0,00 |
-| Ancho de banda (5 GB/mes incluidos) | Render | $0,00 | $0,00 |
-| **Total recurrente** | | **$13,00** | **$78,00** |
+| Concepto | Cantidad | Precio por unidad | Total | Enlace del precio, fecha y estado |
+|---|---|---:|---:|---|
+| Servicio web (512 MB RAM) | 6 meses | $7,00/mes | $42,00 | [Render](https://render.com/pricing) — 2026-12-06, `leído` |
+| PostgreSQL (256 MB RAM) | 6 meses | $6,00/mes | $36,00 | [Render](https://render.com/pricing) — 2026-12-06, `leído` |
+| Correo (SMTP de Gmail) | 6 meses | $0,00 | $0,00 | [Gmail](https://support.google.com/mail/answer/22839) — 2026-12-06, `leído` |
+| Ancho de banda (5 GB/mes incluidos) | 6 meses | $0,00 | $0,00 | [Render](https://render.com/pricing) — 2026-12-06, `leído` |
+| **Total recurrente** | | **$13,00/mes** | **$78,00** | no aplica (≈ 72,22 €) |
 
 ### 6.4 Total
 
@@ -257,6 +257,8 @@ Se elige **Render de pago** por tres motivos: despliegue directo desde GitHub, P
 
 En esta fase miCita no es una empresa: no hay clientes, facturación ni empleados. La financiación se limita a cubrir el presupuesto del apartado 6 con **ahorro propio**, sin préstamos ni subvenciones.
 
+**Dinero necesario para empezar:** $24,17 (≈ 22,38 €).
+
 ### 7.1 Cuánto dinero hace falta
 
 | Momento | Concepto | USD | EUR (≈) |
@@ -271,8 +273,11 @@ El desembolso inicial real es de **$24,17 (≈22,38 €)**. El resto se paga mes
 
 ### 7.2 De dónde sale
 
+| Origen del dinero | Cantidad | Condiciones |
+|---|---:|---|
+| Ahorro propio | $98,09 reservados (≈ 90,82 €); $24,17 de desembolso inicial (≈ 22,38 €) | Sin préstamo, sin intereses y sin ingresos; se paga mes a mes |
+
 - **Fuente única:** ahorro propio del autor.
-- **Compromiso:** se reservan **$98,09 (≈90,82 €)** antes de empezar y se pagan las cuotas mensuales de $13,00.
 - **Sin deuda:** no hay préstamo, tarjeta financiada ni inversor; nada que devolver ni intereses.
 - **Sin ingresos:** al no haber empresa ni clientes reales, el proyecto no genera facturación con la que recuperar el gasto.
 
@@ -304,7 +309,7 @@ flowchart LR
 
 ### 8.2 Partes de la aplicación, datos e interfaz
 
-#### 8.2.1 Partes y comunicación
+#### 8.2.1 Partes de la aplicación
 
 ```mermaid
 flowchart TB
@@ -334,7 +339,7 @@ flowchart TB
     JOB -->|"correo"| MAIL
 ```
 
-La parte cliente es HTML, CSS y JavaScript, y consume la API REST. La API valida los datos, aplica las reglas del motor de disponibilidad y guarda en PostgreSQL. La seguridad protege el panel; la página pública queda abierta solo a consulta y reserva. La tarea de recordatorios se ejecuta en el servidor y usa el correo de Gmail.
+**Cómo leerlo:** La parte cliente es HTML, CSS y JavaScript, y consume la API REST. La API valida los datos, aplica las reglas del motor de disponibilidad y guarda en PostgreSQL. La seguridad protege el panel; la página pública queda abierta solo a consulta y reserva. La tarea de recordatorios se ejecuta en el servidor y usa el correo de Gmail.
 
 #### 8.2.2 Datos
 
@@ -356,6 +361,8 @@ erDiagram
     SERVICEOFFERING ||--o{ APPOINTMENT : tipo
     APPOINTMENT ||--o{ REMINDER : genera
 ```
+
+**Cómo leerlo:** El negocio (`Business`) es la raíz: agrupa propietario, trabajadores, servicios, clientes y calendarios. De cada calendario cuelgan franjas, descansos y días no laborables; cada cita une cliente, trabajador y servicio, y puede generar recordatorios.
 
 | Entidad (código) | Tabla | Campos principales |
 |---|---|---|
@@ -382,15 +389,27 @@ Reglas que se aplican en la base de datos:
 
 #### 8.2.3 Interfaz
 
-| Pantalla | Ruta | Quién | Qué permite | Requisitos |
-|---|---|---|---|---|
-| Página pública | `/` | Cliente | Elegir servicio, ver huecos, escoger trabajador o «cualquiera» y reservar con nombre, teléfono y correo | RF-04, RF-05 |
-| Acceso | `/login` | Empresario | Iniciar sesión con correo y contraseña | RNF-04 |
-| Calendario | `/panel` | Empresario | Ver el día o la semana y crear, editar o cancelar citas | RF-03 |
-| Horarios | `/panel/horarios` | Empresario | Configurar franjas, descansos, días no laborables y cupo diario | RF-01, RF-02 |
-| Negocio | `/panel/negocio` | Empresario | Gestionar servicios y trabajadores | RF-01, RF-05 |
-| Clientes | `/panel/clientes` | Empresario | Buscar por nombre o teléfono y ver el historial | RF-06 |
-| Recordatorios | `/panel/recordatorios` | Empresario | Ver los avisos enviados y los errores | RF-07 |
+| Pantalla | Quién la usa | Qué se ve y qué se puede hacer | Requisitos |
+|---|---|---|---|
+| Página pública (`/`) | Cliente | Elegir servicio, ver huecos, escoger trabajador o «cualquiera» y reservar con nombre, teléfono y correo | RF-04, RF-05 |
+| Acceso (`/login`) | Empresario | Iniciar sesión con correo y contraseña | RNF-04 |
+| Calendario (`/panel`) | Empresario | Ver el día o la semana y crear, editar o cancelar citas | RF-03 |
+| Horarios (`/panel/horarios`) | Empresario | Configurar franjas, descansos, días no laborables y cupo diario | RF-01, RF-02 |
+| Negocio (`/panel/negocio`) | Empresario | Gestionar servicios y trabajadores | RF-01, RF-05 |
+| Clientes (`/panel/clientes`) | Empresario | Buscar por nombre o teléfono y ver el historial | RF-06 |
+| Recordatorios (`/panel/recordatorios`) | Empresario | Ver los avisos enviados y los errores | RF-07 |
+
+```mermaid
+flowchart LR
+    PUB["Página pública /"] -->|"El cliente reserva"| CAL["Calendario /panel"]
+    LOG["Acceso /login"] -->|"El empresario inicia sesión"| CAL
+    CAL --> HOR["Horarios /panel/horarios"]
+    CAL --> NEG["Negocio /panel/negocio"]
+    CAL --> CLI["Clientes /panel/clientes"]
+    CAL --> REC["Recordatorios /panel/recordatorios"]
+```
+
+**Cómo leerlo:** El cliente solo pasa por la página pública; al reservar, la cita aparece en el calendario del panel. El empresario entra por el acceso y desde el calendario llega a horarios, negocio, clientes y recordatorios. No hay más pantallas en el MVP.
 
 La interfaz sigue WCAG 2.1 AA: etiquetas asociadas a los campos, navegación con teclado, foco visible, mensajes de error claros y contraste suficiente. Se comprueba con la auditoría P-13.
 
@@ -400,17 +419,17 @@ Los aspectos de calidad salen de los RNF del `01-analisis.md`. Cada uno tiene un
 
 ### 9.1 Aspectos y umbrales
 
-| Aspecto | Umbral | Comprobación | Requisito |
-|---|---|---|---|
-| Rendimiento | `GET /api/availability` con promedio < 2 s en 10 consultas consecutivas | Prueba P-11 | RNF-01 |
-| Disponibilidad | ≥ 99 % de uptime entre 08:00 y 20:00 durante una semana | Prueba P-12 | RNF-02 |
-| Accesibilidad | 0 errores críticos con axe; WCAG 2.1 AA | Prueba P-13 | RNF-03 |
-| Seguridad | Contraseñas con BCrypt y sal; secretos en variables de entorno, nunca en Git | P-08 y revisión del repositorio | RNF-04 |
-| Integridad de la agenda | 0 solapamientos por trabajador; 0 citas fuera de horario o por encima del cupo | P-01 a P-04 y restricción de exclusión en PostgreSQL | RF-01 a RF-05 |
-| Privacidad | Solo datos ficticios; ningún dato personal real en la base de datos ni en el repositorio | P-09 | REST-02 |
-| Compatibilidad | Chrome, Firefox y Edge actuales; ancho mínimo de 360 px | Prueba manual en los tres navegadores | Criterio de diseño |
-| Copias | Recuperación a un punto de los últimos 3 días (Render) y una restauración de prueba antes de H3 | Revisión manual | Criterio de diseño |
-| Mantenibilidad | Compila y todas las pruebas pasan antes de cada entrega | Ejecución local y revisión del tutor | Criterio de diseño |
+| Aspecto | Umbral | Cómo lo voy a medir |
+|---|---|---|
+| Rendimiento | `GET /api/availability` con promedio < 2 s en 10 consultas consecutivas | Prueba P-11 (RNF-01) |
+| Disponibilidad | ≥ 99 % de uptime entre 08:00 y 20:00 durante una semana | Prueba P-12 (RNF-02) |
+| Accesibilidad | 0 errores críticos con axe; WCAG 2.1 AA | Prueba P-13 (RNF-03) |
+| Seguridad | Contraseñas con BCrypt y sal; secretos en variables de entorno, nunca en Git | P-08 y revisión del repositorio (RNF-04) |
+| Integridad de la agenda | 0 solapamientos por trabajador; 0 citas fuera de horario o por encima del cupo | P-01 a P-04 y restricción de exclusión en PostgreSQL (RF-01 a RF-05) |
+| Privacidad | Solo datos ficticios; ningún dato personal real en la base de datos ni en el repositorio | P-09 (REST-02) |
+| Compatibilidad | Chrome, Firefox y Edge actuales; ancho mínimo de 360 px | Prueba manual en los tres navegadores (criterio de diseño) |
+| Copias | Recuperación a un punto de los últimos 3 días (Render) y una restauración de prueba antes de H3 | Revisión manual (criterio de diseño) |
+| Mantenibilidad | Compila y todas las pruebas pasan antes de cada entrega | Ejecución local y revisión del tutor (criterio de diseño) |
 
 La recuperación de PostgreSQL la ofrece Render en bases de datos de pago: [Render: copias y recuperación](https://render.com/docs/postgresql-backups) — 2026-12-06, `leído`.
 
